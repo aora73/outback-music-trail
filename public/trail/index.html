@@ -21,7 +21,7 @@
     background: var(--cream);
     color: var(--ink);
     line-height: 1.5;
-    padding-bottom: calc(7.25rem + env(safe-area-inset-bottom, 0px));
+    padding-bottom: 70px;
   }
   header {
     background: var(--dark);
@@ -44,7 +44,7 @@
     background: var(--dark);
     display: flex;
     justify-content: space-around;
-    padding: 0.45rem 0.2rem calc(0.5rem + env(safe-area-inset-bottom, 0px));
+    padding: 0.4rem 0;
     z-index: 200;
     border-top: 1px solid #333;
   }
@@ -52,12 +52,10 @@
     background: none;
     border: none;
     color: #aaa;
-    font-size: 0.62rem;
-    line-height: 1.15;
-    padding: 0.2rem 0;
+    font-size: 0.65rem;
+    padding: 0.25rem 0.1rem;
     cursor: pointer;
     flex: 1;
-    min-width: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -239,51 +237,55 @@
 <section id="stay" class="section">
   <div class="section-logo"><img src="aora_logo_resized.jpg" alt="AORA"></div>
   <h2>Camping & Caravan Parks</h2>
-  <p style="margin-bottom:0.7rem; font-size:0.88rem; color:var(--soft);">Book early for May. Most towns have powered sites, dump points and pet-friendly options. Links open external booking sites where available.</p>
+  <p style="margin-bottom:0.7rem; font-size:0.88rem; color:var(--soft);">Book early for May 2027. Most towns have powered sites, dump points and pet-friendly options. Prefer venue websites below; tourism board pages noted where no direct site exists. If no web link is listed, contact the park by phone or via the local visitor centre.</p>
 
   <div class="card">
     <h3>Charleville</h3>
     <span class="badge green">Powered</span><span class="badge">Dump point</span>
-    <div class="park"><strong>Cobb & Co Caravan Park</strong> – central, good facilities, cabins. <a href="https://www.outbackqueensland.com.au/accommodation/cobb-and-co-caravan-park-charleville/" target="_blank">Details →</a></div>
-    <div class="park"><strong>CMCA RV Park / Bush Camp</strong> – self-contained, seasonal (Apr–Oct).</div>
-    <div class="park"><strong>Bailey Bar Caravan Park</strong> – grassy sites, pet-friendly.</div>
+    <div class="park"><strong>Cobb & Co Caravan Park</strong> – central, good facilities, cabins. <a href="https://www.caravanparkscharleville.com.au/" target="_blank">Venue site →</a></div>
+    <div class="park"><strong>CMCA RV Park / Bush Camp</strong> – self-contained, seasonal (Apr–Oct). <a href="https://parks.cmca.au/park/charleville" target="_blank">CMCA page →</a></div>
+    <div class="park"><strong>Bailey Bar Caravan Park</strong> – grassy sites, pet-friendly, camp oven dinners. <a href="https://www.charlevillebaileybar.com.au/" target="_blank">Venue site →</a></div>
+    <div class="park"><strong>Evening Star Tourist Park / Bush Camp</strong> – 8 km west, bush setting. <a href="https://www.eveningstar.com.au/" target="_blank">Venue site →</a></div>
   </div>
   <div class="card">
     <h3>Blackall</h3>
     <span class="badge green">Powered</span>
-    <div class="park"><strong>Blackall Caravan Park</strong> (Garden St) – convenient for the Woolscour event.</div>
+    <div class="park"><strong>Blackall Caravan Park</strong> (53 Garden St) – convenient for the Woolscour event, artesian spa nearby. <a href="https://blackallcaravanpark.com.au/" target="_blank">Venue site →</a></div>
   </div>
   <div class="card">
     <h3>Barcaldine</h3>
     <span class="badge green">Powered</span>
-    <div class="park"><strong>Roses ‘N’ Things Caravan Park</strong> and other town options near the Tree of Knowledge.</div>
+    <div class="park"><strong>Roses ‘N’ Things Caravan Park</strong> – boutique garden park near Tree of Knowledge. <a href="https://rosesnthingscaravanparkbarcaldine.com/" target="_blank">Venue site →</a></div>
+    <div class="park">Other town options listed on <a href="https://www.explorethebarcaldineregion.com.au/" target="_blank">Explore Barcaldine Region →</a></div>
   </div>
   <div class="card">
     <h3>Longreach</h3>
     <span class="badge green">Powered</span><span class="badge">Riverfront</span>
-    <div class="park"><strong>Longreach Caravan Park</strong> (Ibis St) – walk to town.</div>
-    <div class="park"><strong>The Muddy Duck</strong> – Thomson River, larger sites, pet-friendly.</div>
-    <div class="park"><strong>Longreach Tourist Park</strong></div>
+    <div class="park"><strong>Longreach Caravan Park</strong> (Ibis St) – walk to town. <a href="https://www.longreachcaravanpark.com.au/" target="_blank">Venue site →</a></div>
+    <div class="park"><strong>The Muddy Duck</strong> – Thomson River, larger sites, pet-friendly. <a href="https://muddyduck.com.au/" target="_blank">Venue site →</a></div>
+    <div class="park"><strong>Longreach Tourist Park</strong> – pool, close to attractions. <a href="https://hampshireholidays.com.au/parks/qld/longreach-tourist-park" target="_blank">Venue site →</a></div>
   </div>
   <div class="card">
     <h3>Winton</h3>
     <span class="badge green">Powered</span><span class="badge">Free options</span>
-    <div class="park"><strong>Winton Wanderers</strong>, <strong>Pelican</strong>, <strong>Tattersalls</strong> caravan parks.</div>
-    <div class="park">Free camping at Long Waterhole (check conditions and local rules).</div>
+    <div class="park"><strong>Winton Wanderers Caravan Park</strong> – large drive-through sites. <a href="https://www.wintonwandererscaravanpark.com.au/" target="_blank">Venue site →</a></div>
+    <div class="park"><strong>Pelican Caravan Park & Cabins</strong> – main street, family-owned. <a href="https://www.thepelicancaravanparkandcabin.com/" target="_blank">Venue site →</a></div>
+    <div class="park"><strong>Tattersalls Hotel & Van Park</strong> – central, opposite the hotel. No dedicated website found; see <a href="https://www.experiencewinton.com.au/Stay/Winton-Town/Tattersalls-Hotel-Van-Park" target="_blank">Experience Winton →</a> or call (07) 4657 1309.</div>
+    <div class="park">Free camping at Long Waterhole (check conditions and local rules via visitor centre).</div>
   </div>
   <div class="card">
     <h3>Julia Creek</h3>
     <span class="badge green">Powered</span>
-    <div class="park"><strong>Julia Creek Caravan Park</strong> – convenient for Dinner Under the Stars. Artesian baths nearby.</div>
+    <div class="park"><strong>Julia Creek Caravan Park</strong> – convenient for Dinner Under the Stars, artesian baths on site. <a href="https://atthecreek.com.au/julia-creek-caravan-park/" target="_blank">At the Creek →</a></div>
   </div>
   <div class="card">
     <h3>Mount Isa</h3>
     <span class="badge green">Powered</span><span class="badge">Multiple</span>
-    <div class="park"><strong>Discovery Parks – Argylla / Mount Isa</strong></div>
-    <div class="park"><strong>AAOK Moondarra Caravan Park</strong></div>
-    <div class="park"><strong>Sunset Tourist Park</strong></div>
+    <div class="park"><strong>Discovery Parks – Argylla</strong> – established holiday park. <a href="https://www.discoveryholidayparks.com.au/caravan-parks/queensland/outback-queensland/mount-isa-argylla/park-info" target="_blank">Venue site →</a></div>
+    <div class="park"><strong>AAOK Moondarra Caravan Park</strong> – near airport / Lake Moondarra. <a href="https://www.moondarracaravanpark.com.au/" target="_blank">Venue site →</a></div>
+    <div class="park"><strong>Sunset Tourist Park</strong> – locally owned, pool, close to town. <a href="https://www.sunsettop.com.au/" target="_blank">Venue site →</a></div>
   </div>
-  <div class="tip">Also check showgrounds, free camps and apps like Camps Australia Wide or WikiCamps for current availability and rules.</div>
+  <div class="tip">Also check showgrounds, free camps and apps like Camps Australia Wide or WikiCamps for current availability and rules. Official QLD Music Trails accommodation notes: <a href="https://qldmusictrails.com/journal/understand-the-outback-trail/" target="_blank">here</a>.</div>
 </section>
 
 <!-- TIPS -->
@@ -335,68 +337,47 @@
     <ul style="padding-left:1.1rem; font-size:0.92rem;">
       <li>Book accommodation early — May is busy with trail travellers.</li>
       <li>Fuel up in every major town.</li>
-      <li>Check road conditions via <a href="https://www.racq.com.au/road-conditions" target="_blank">RACQ</a> before leaving each day.</li>
-      <li>Suitable for caravan, 4WD and RV (sealed highway).</li>
-      <li>Free days built in between events for exploring.</li>
-      <li>Wildlife hazard at dawn and dusk — slow down.</li>
-      <li>Tickets: <a href="https://qldmusictrails.com/trails/the-outback-trail/" target="_blank">qldmusictrails.com</a></li>
+      <li>Check road conditions via RACQ before each leg.</li>
+      <li>Carry extra water, spare tyre, recovery gear and basic tools.</li>
+      <li>Wildlife on the road is common at dawn and dusk — slow down.</li>
+      <li>UHF channel 40 is the standard call channel.</li>
     </ul>
   </div>
-  <div class="tip">Super Pass (~$249) covers all events including the exclusive welcome and Dinner Under the Stars. Individual event tickets also available.</div>
 </section>
 
 <!-- PREP -->
 <section id="prep" class="section">
   <div class="section-logo"><img src="aora_logo_resized.jpg" alt="AORA"></div>
   <h2>Preparation</h2>
-  <p style="font-size:0.9rem; margin-bottom:0.8rem; color:var(--soft);">Get yourself, your vehicle and your caravan ready for the Outback Trail.</p>
-
   <div class="card">
-    <h3>Preparing Yourself</h3>
+    <h3>Yourself</h3>
     <ul style="padding-left:1.1rem; font-size:0.92rem;">
-      <li>Build fitness for long drives – stretch regularly and take breaks every 2 hours</li>
-      <li>Sun protection: wide-brim hat, SPF 50+ sunscreen, long sleeves and sunglasses</li>
-      <li>Hydrate constantly – carry at least 4–5 litres of water per person per day</li>
-      <li>Personal first-aid kit + any prescription medications (with extras)</li>
-      <li>Mental readiness: remote areas mean limited mobile coverage and services</li>
-      <li>Clothing layers – hot days, cool nights in May outback</li>
-      <li>Share your itinerary with someone at home and check in when possible</li>
-      <li>Insect repellent, lip balm, and a good pair of boots or sturdy shoes</li>
-      <li>Cash is king in smaller towns – ATMs can be unreliable</li>
+      <li>Fitness: short walks and stretches help with long driving days</li>
+      <li>Sun protection: hat, sunscreen, sunglasses, long sleeves</li>
+      <li>Medications and a basic first-aid kit</li>
+      <li>Offline maps and downloaded music/podcasts</li>
     </ul>
   </div>
-
   <div class="card">
-    <h3>Preparing Your Car</h3>
+    <h3>Car</h3>
     <ul style="padding-left:1.1rem; font-size:0.92rem;">
-      <li>Full mechanical service before departure (oil, filters, belts, brakes, cooling system)</li>
-      <li>Tyres: good tread depth, two spares recommended, pressure gauge and repair kit</li>
-      <li>Check battery, alternator and all lights/indicators</li>
-      <li>Air filter and radiator – dust is constant on outback roads</li>
-      <li>Recovery gear if 4WD: snatch strap, shackles, shovel, traction boards</li>
-      <li>Fuel strategy: long-range tank or jerry cans – fill up in every major town</li>
-      <li>UHF radio fitted and programmed (channel 40 for roadtrains)</li>
-      <li>Tool kit, spare belts, hoses, fuses and basic spares</li>
-      <li>Check tow hitch, wiring and brake controller if towing</li>
+      <li>Full service before leaving home</li>
+      <li>Tyres (including spare) at correct pressure for highway and loaded travel</li>
+      <li>Fluids, battery, lights and wipers checked</li>
+      <li>Recovery gear, snatch strap, shovel, air compressor</li>
+      <li>UHF radio fitted and tested</li>
     </ul>
   </div>
-
   <div class="card">
-    <h3>Preparing Your Caravan</h3>
+    <h3>Caravan / Camper</h3>
     <ul style="padding-left:1.1rem; font-size:0.92rem;">
-      <li>Service bearings, brakes, suspension and coupling before the trip</li>
-      <li>Tyres in good condition with a spare that matches the caravan</li>
-      <li>Electrical system: check battery health, solar if fitted, fridge operation</li>
-      <li>Water tanks full, waste valves working, and spare water container</li>
-      <li>Load correctly – heavy items low and over the axles, stay within ATM</li>
-      <li>Safety: breakaway cable, safety chains, wheel chocks and levelling blocks</li>
-      <li>Dust seals on doors/windows and check for leaks</li>
-      <li>Spare parts: bulbs, fuses, gas fittings, wheel bearings if possible</li>
-      <li>Stabiliser legs, awning and any external fittings secured for travel</li>
+      <li>Bearings, brakes, coupling and safety chains serviced</li>
+      <li>Tyres and spare in good condition</li>
+      <li>Extra water tanks filled</li>
+      <li>Level and stabilisers working</li>
       <li>Practice hitching and unhitching before you leave home</li>
     </ul>
   </div>
-
   <div class="tip">Complete these checks well before you leave. Remote recovery is expensive and slow — prevention is far better than a roadside fix.</div>
 </section>
 
